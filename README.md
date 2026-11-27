@@ -1,4 +1,4 @@
-# Announcement - Node.js task runner removals
+## Announcement - Node.js task runner removals
 
 Upcoming agent releases change the bundled Node.js task runners:
 
